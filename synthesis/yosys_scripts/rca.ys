@@ -1,0 +1,7 @@
+read_verilog rtl/rca.v
+hierarchy -top rca
+proc
+opt
+techmap
+opt
+stat
