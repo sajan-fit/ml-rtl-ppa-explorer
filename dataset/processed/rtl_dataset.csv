@@ -1,0 +1,4 @@
+architecture,cell_$_ANDNOT_,cell_$_AND_,cell_$_MUX_,cell_$_NAND_,cell_$_NOR_,cell_$_NOT_,cell_$_ORNOT_,cell_$_OR_,cell_$_XNOR_,cell_$_XOR_,design,total_cells,width
+Ripple Carry Adder,10,1,,7,5,,,1,9,7,rca,40,8
+Carry Lookahead Adder,27,2,,6,7,,10,23,9,7,cla,91,8
+Carry Select Adder,14,1,4,8,6,3,,3,9,11,csla,59,8
