@@ -1,0 +1,43 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== csla8_b2 TIMING REPORT =====
+Startpoint: b[1] (input port clocked by VCLK)
+Endpoint: sum[7] (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock VCLK (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v b[1] (in)
+   0.1619    0.1619 v _082_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.1695    0.3315 v _083_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.4303    0.7617 v _094_/X (sky130_fd_sc_hd__a2111o_1)
+   0.3536    1.1154 ^ _104_/Y (sky130_fd_sc_hd__a311oi_1)
+   0.1641    1.2794 v _110_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2766    1.5560 ^ _117_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.0000    1.5560 ^ sum[7] (out)
+             1.5560   data arrival time
+
+  10.0000   10.0000   clock VCLK (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -1.5560   data arrival time
+-------------------------------------------------------------
+             8.4440   slack (MET)
+
+
+===== csla8_b2 WORST SLACK =====
+worst slack max 8.44
+===== csla8_b2 AREA =====
+Error: run_csla8_b2_sta.tcl, 16 invalid command name "report_design_area"

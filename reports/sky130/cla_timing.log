@@ -1,0 +1,41 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== CLA TIMING REPORT =====
+Startpoint: b[0] (input port clocked by VCLK)
+Endpoint: cout (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock VCLK (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v b[0] (in)
+   0.4012    0.4012 v _28_/X (sky130_fd_sc_hd__maj3_1)
+   0.1973    0.5985 ^ _36_/Y (sky130_fd_sc_hd__o221ai_1)
+   0.2084    0.8069 ^ _48_/X (sky130_fd_sc_hd__a311o_1)
+   0.1245    0.9314 v _52_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.3974    1.3288 v _57_/X (sky130_fd_sc_hd__maj3_1)
+   0.4084    1.7373 v _58_/X (sky130_fd_sc_hd__maj3_1)
+   0.0000    1.7373 v cout (out)
+             1.7373   data arrival time
+
+  10.0000   10.0000   clock VCLK (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -1.7373   data arrival time
+-------------------------------------------------------------
+             8.2627   slack (MET)
+
+
+===== CLA WORST SLACK =====
+worst slack max 8.26

@@ -1,0 +1,8 @@
+adder,width,block_size,technology,mapped_cells,mapped_area_um2,mapped_test_vectors,status
+RCA,8,NA,sky130_fd_sc_hd,24,220.2112,131072,PASS
+CLA,8,NA,sky130_fd_sc_hd,35,250.2400,131072,PASS
+CSLA,8,4,sky130_fd_sc_hd,34,261.5008,131072,PASS
+RCA,16,NA,sky130_fd_sc_hd,48,440.4224,10000,PASS
+CLA,16,NA,sky130_fd_sc_hd,91,585.5616,10000,PASS
+CSLA,16,4,sky130_fd_sc_hd,79,578.0544,10000,PASS
+CSLA,16,8,sky130_fd_sc_hd,71,548.0256,10000,PASS

@@ -1,0 +1,45 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== csla8_b8 TIMING REPORT =====
+Startpoint: cin (input port clocked by VCLK)
+Endpoint: cout (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock VCLK (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v cin (in)
+   0.3945    0.3945 v _65_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    0.7865 v _67_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.1785 v _69_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.5705 v _71_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.9625 v _73_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    2.3545 v _76_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    2.7465 v _79_/X (sky130_fd_sc_hd__maj3_1)
+   0.4084    3.1550 v _82_/X (sky130_fd_sc_hd__maj3_1)
+   0.0000    3.1550 v cout (out)
+             3.1550   data arrival time
+
+  10.0000   10.0000   clock VCLK (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.1550   data arrival time
+-------------------------------------------------------------
+             6.8450   slack (MET)
+
+
+===== csla8_b8 WORST SLACK =====
+worst slack max 6.85
+===== csla8_b8 AREA =====
+Error: run_csla8_b8_sta.tcl, 16 invalid command name "report_design_area"

@@ -1,0 +1,90 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: b[0] (input port)
+Endpoint: sum[7] (output port)
+Path Group: path delay
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00 v input external delay
+   2.80    0.00    0.00    0.00 v b[0] (in)
+                                  b[0] (net)
+           0.00    0.00    0.00 v _191_/I (INV)
+   2.00    3.79    2.50    2.50 ^ _191_/ZN (INV)
+                                  _112_ (net)
+           3.79    0.00    2.50 ^ _209_/A2 (NAND2)
+   2.00    5.91    3.39    5.89 v _209_/ZN (NAND2)
+                                  _130_ (net)
+           5.91    0.00    5.89 v _210_/A2 (NAND2)
+   2.80    9.05    4.48   10.37 ^ _210_/ZN (NAND2)
+                                  _131_ (net)
+           9.05    0.00   10.37 ^ _211_/I (INV)
+   2.00    7.43    2.97   13.34 v _211_/ZN (INV)
+                                  _132_ (net)
+           7.43    0.00   13.34 v _212_/A2 (NAND2)
+   4.00   11.10    6.09   19.42 ^ _212_/ZN (NAND2)
+                                  _133_ (net)
+          11.10    0.00   19.42 ^ _213_/A2 (NAND2)
+   2.80    9.78    4.71   24.13 v _213_/ZN (NAND2)
+                                  _134_ (net)
+           9.78    0.00   24.13 v _218_/A1 (NAND2)
+   4.00   11.85    6.23   30.37 ^ _218_/ZN (NAND2)
+                                  _139_ (net)
+          11.85    0.00   30.37 ^ _219_/A2 (NAND2)
+   2.80   10.01    4.74   35.11 v _219_/ZN (NAND2)
+                                  _140_ (net)
+          10.01    0.00   35.11 v _221_/A2 (NAND2)
+   4.00   11.92    6.24   41.35 ^ _221_/ZN (NAND2)
+                                  _142_ (net)
+          11.92    0.00   41.35 ^ _222_/A2 (NAND2)
+   2.80   10.04    4.75   46.10 v _222_/ZN (NAND2)
+                                  _143_ (net)
+          10.04    0.00   46.10 v _224_/A2 (NAND2)
+   4.00   11.93    6.25   52.35 ^ _224_/ZN (NAND2)
+                                  _145_ (net)
+          11.93    0.00   52.35 ^ _225_/A2 (NAND2)
+   2.80   10.04    4.75   57.09 v _225_/ZN (NAND2)
+                                  _146_ (net)
+          10.04    0.00   57.09 v _232_/A1 (NAND2)
+   4.80   13.58    7.30   64.40 ^ _232_/ZN (NAND2)
+                                  _153_ (net)
+          13.58    0.00   64.40 ^ _233_/I (INV)
+   2.00    9.25    3.21   67.60 v _233_/ZN (INV)
+                                  _154_ (net)
+           9.25    0.00   67.60 v _245_/A1 (NAND2)
+   4.80   13.33    7.25   74.85 ^ _245_/ZN (NAND2)
+                                  _165_ (net)
+          13.33    0.00   74.85 ^ _246_/I (INV)
+   2.00    9.15    3.19   78.04 v _246_/ZN (INV)
+                                  _166_ (net)
+           9.15    0.00   78.04 v _260_/A1 (NAND2)
+   4.80   13.29    7.24   85.28 ^ _260_/ZN (NAND2)
+                                  _073_ (net)
+          13.29    0.00   85.28 ^ _261_/I (INV)
+   2.00    9.14    3.19   88.48 v _261_/ZN (INV)
+                                  _074_ (net)
+           9.14    0.00   88.48 v _278_/A1 (NAND2)
+   4.00   11.64    6.19   94.67 ^ _278_/ZN (NAND2)
+                                  _090_ (net)
+          11.64    0.00   94.67 ^ _279_/A2 (NAND2)
+   0.80    5.80    2.05   96.72 v _279_/ZN (NAND2)
+                                  _091_ (net)
+           5.80    0.00   96.72 v _280_/I (INV)
+   0.00    3.07    1.09   97.81 ^ _280_/ZN (INV)
+                                  _181_ (net)
+           3.07    0.00   97.81 ^ sum[7] (out)
+                          97.81   data arrival time
+
+                   0.00    0.00   max_delay
+                   0.00    0.00   output external delay
+                           0.00   data required time
+-----------------------------------------------------------------------
+                           0.00   data required time
+                         -97.81   data arrival time
+-----------------------------------------------------------------------
+                         -97.81   slack (VIOLATED)

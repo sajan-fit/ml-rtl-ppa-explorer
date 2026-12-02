@@ -1,0 +1,41 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== CSLA TIMING REPORT =====
+Startpoint: a[0] (input port clocked by VCLK)
+Endpoint: sum[7] (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock VCLK (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v a[0] (in)
+   0.3945    0.3945 v _26_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    0.7865 v _28_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.1785 v _30_/X (sky130_fd_sc_hd__maj3_1)
+   0.4135    1.5920 v _32_/X (sky130_fd_sc_hd__maj3_1)
+   0.1222    1.7141 ^ _46_/Y (sky130_fd_sc_hd__nand4_1)
+   0.2440    1.9581 ^ _53_/X (sky130_fd_sc_hd__xor2_1)
+   0.0000    1.9581 ^ sum[7] (out)
+             1.9581   data arrival time
+
+  10.0000   10.0000   clock VCLK (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -1.9581   data arrival time
+-------------------------------------------------------------
+             8.0419   slack (MET)
+
+
+===== CSLA WORST SLACK =====
+worst slack max 8.04

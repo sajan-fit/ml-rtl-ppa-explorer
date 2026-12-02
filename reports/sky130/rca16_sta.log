@@ -1,0 +1,51 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== RCA16 TIMING REPORT =====
+Startpoint: Cin (input port clocked by VCLK)
+Endpoint: Cout (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock VCLK (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v Cin (in)
+   0.3945    0.3945 v _33_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    0.7865 v _36_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.1785 v _39_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.5705 v _42_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    1.9625 v _45_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    2.3545 v _48_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    2.7465 v _51_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    3.1385 v _54_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    3.5305 v _57_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    3.9225 v _60_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    4.3145 v _63_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    4.7065 v _66_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    5.0985 v _69_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    5.4905 v _72_/X (sky130_fd_sc_hd__maj3_1)
+   0.3920    5.8826 v _75_/X (sky130_fd_sc_hd__maj3_1)
+   0.4084    6.2910 v _78_/X (sky130_fd_sc_hd__maj3_1)
+   0.0000    6.2910 v Cout (out)
+             6.2910   data arrival time
+
+  10.0000   10.0000   clock VCLK (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -6.2910   data arrival time
+-------------------------------------------------------------
+             3.7090   slack (MET)
+
+
+===== RCA16 WORST SLACK =====
+worst slack max 3.71

@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Python and notebook cache
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Simulation temporary files
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+adder_sim
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated simulation executables
+/simulation/
+
+# Invalid preliminary power report
+/reports/csla_power.rpt

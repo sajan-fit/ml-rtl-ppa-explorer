@@ -1,0 +1,11 @@
+adder,width,block_size,technology,mapped_cells,area_um2,critical_delay_ns,worst_slack_ns,mapped_test_vectors,timing_status
+RCA,8,NA,sky130_fd_sc_hd,24,220.2112,3.1550,6.8450,131072,MET
+CLA,8,NA,sky130_fd_sc_hd,35,250.2400,1.7373,8.2627,131072,MET
+CSLA,8,4,sky130_fd_sc_hd,34,261.5008,1.9581,8.0419,131072,MET
+RCA,16,NA,sky130_fd_sc_hd,48,440.4224,6.2910,3.7090,10000,MET
+CLA,16,NA,sky130_fd_sc_hd,91,585.5616,2.5048,7.4952,10000,MET
+CSLA,16,4,sky130_fd_sc_hd,79,578.0544,2.7650,7.2350,10000,MET
+CSLA,16,8,sky130_fd_sc_hd,71,548.0256,3.3528,6.6472,10000,MET
+CSLA,16,2,sky130_fd_sc_hd,92,599.3248,3.0377,6.9623,10000,MET
+CSLA,8,2,sky130_fd_sc_hd,42,287.7760,1.5560,8.4440,131072,MET
+CSLA,8,8,sky130_fd_sc_hd,24,220.2112,3.1550,6.8450,131072,MET

@@ -1,0 +1,45 @@
+OpenSTA 3.1.0 90e9816ed7 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== CSLA16 BLOCK2 TIMING REPORT =====
+Startpoint: b[1] (input port clocked by VCLK)
+Endpoint: sum[15] (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock VCLK (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v b[1] (in)
+   0.1619    0.1619 v _168_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.1532    0.3151 v _169_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.5948    0.9099 ^ _178_/Y (sky130_fd_sc_hd__a2111oi_0)
+   0.3132    1.2232 ^ _192_/X (sky130_fd_sc_hd__o2111a_1)
+   0.1344    1.3576 v _203_/Y (sky130_fd_sc_hd__o311ai_0)
+   0.4105    1.7680 v _216_/X (sky130_fd_sc_hd__a311o_1)
+   0.3756    2.1436 v _228_/X (sky130_fd_sc_hd__a311o_1)
+   0.3630    2.5067 v _240_/X (sky130_fd_sc_hd__a311o_1)
+   0.2625    2.7691 ^ _245_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.2685    3.0377 ^ _252_/X (sky130_fd_sc_hd__xor2_1)
+   0.0000    3.0377 ^ sum[15] (out)
+             3.0377   data arrival time
+
+  10.0000   10.0000   clock VCLK (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.0377   data arrival time
+-------------------------------------------------------------
+             6.9623   slack (MET)
+
+
+===== CSLA16 BLOCK2 WORST SLACK =====
+worst slack max 6.96
